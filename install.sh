@@ -39,7 +39,7 @@ fi
 # Clone and install yt-cli
 echo "[INFO] Fetching yt-cli source code..."
 TMP_DIR=$(mktemp -d)
-git clone https://github.com/hrith/yt-cli.git "$TMP_DIR"
+git clone https://github.com/hrithick03/yt-cli.git "$TMP_DIR"
 cd "$TMP_DIR"
 
 echo "[INFO] Installing yt-cli globally via NPM..."

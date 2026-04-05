@@ -25,7 +25,7 @@ if ($null -ne $wingetPath) {
 Write-Host "[INFO] Fetching yt-cli source code and installing globally..." -ForegroundColor Cyan
 $tempDir = Join-Path $env:TEMP "yt-cli-install"
 if (Test-Path $tempDir) { Remove-Item -Recurse -Force $tempDir }
-git clone https://github.com/hrith/yt-cli.git $tempDir
+git clone https://github.com/hrithick03/yt-cli.git $tempDir
 Set-Location $tempDir
 npm install -g .
 
