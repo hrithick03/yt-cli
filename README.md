@@ -32,12 +32,12 @@ This script will automatically detect your OS, install all required dependencies
 
 **Mac / Linux / WSL:**
 ```bash
-curl -fsSL https://raw.githubusercontent.com/hrith/yt-cli/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/hrithick03/yt-cli/main/install.sh | bash
 ```
 
 **Windows (PowerShell):**
 ```powershell
-irm https://raw.githubusercontent.com/hrith/yt-cli/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/hrithick03/yt-cli/main/install.ps1 | iex
 ```
 
 ### Manual NPM Install
