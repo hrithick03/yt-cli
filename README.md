@@ -5,11 +5,12 @@
 
 Launch infinite media streams straight from your terminal. Skip the ads. Build your library. Never leave the command line.
 
+<code>npm i @hrithick0330k/yt-cli</code>
+
 [![npm version](https://badge.fury.io/js/yt-cli.svg)](https://badge.fury.io/js/yt-cli)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 </div>
-
 ---
 
 ## 🚀 Why yt-cli?
