@@ -1,0 +1,27 @@
+{
+  "name": "yt-cli",
+  "version": "1.0.0",
+  "description": "A CLI tool to search and play videos from YouTube",
+  "main": "src/search.js",
+  "bin": {
+    "yt-cli": "./bin/yt-cli.js"
+  },
+  "scripts": {
+    "start": "node bin/yt-cli.js"
+  },
+  "keywords": [
+    "music",
+    "youtube",
+    "cli",
+    "player",
+    "mpv",
+    "yt-dlp",
+    "terminal"
+  ],
+  "author": "hrith",
+  "license": "MIT",
+  "dependencies": {
+    "inquirer": "^8.2.6",
+    "chalk": "^4.1.2"
+  }
+}
